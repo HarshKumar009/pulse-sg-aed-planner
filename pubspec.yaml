@@ -1,0 +1,95 @@
+name: aed_pulse_sg
+description: "A new Flutter project."
+
+
+publish_to: 'none'
+
+
+
+
+
+
+
+
+
+
+
+
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+
+
+
+
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+
+
+  cupertino_icons: ^1.0.8
+  flutter_bloc: ^9.1.1
+  equatable: ^2.1.0
+  get_it: ^9.2.1
+  flutter_map: ^8.3.1
+  latlong2: ^0.10.1
+  intl: ^0.20.3
+  rename_app: ^1.6.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+
+
+
+
+
+  flutter_lints: ^6.0.0
+
+
+
+
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/aed_locations.geojson
+    - assets/data/frozen_routes.json
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
